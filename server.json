@@ -3,7 +3,7 @@
   "name": "io.github.theluckystrike/gbif-biodiversity-esg-species-mcp",
   "title": "GBIF Biodiversity & ESG Species MCP",
   "description": "Live GBIF species taxonomy, IUCN status, biodiversity occurrences, country stats, and datasets.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "repository": {
     "url": "https://github.com/theluckystrike/gbif-biodiversity-esg-species-mcp",
     "source": "github"
